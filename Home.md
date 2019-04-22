@@ -1,2 +1,11 @@
-Pypefitter is an exercise in designing and implementing an open-source software delivery pipeline generator. It's goal is to enable a single abstract pipeline definition to yield multiple concrete pipeline definitions.
+Pypefitter is an open-source software delivery pipeline generator. It's basic goal is to enable a single abstract pipeline definition to yield concrete pipeline definitions across different pipeline providers.
 
+A reasonable question is, "why would I want to do that?" That's a fair question and there are a few responses. First of all, it's an opportunity for me to take some of my research work in model-driven development and mobile applications and apply it to my current area of expertise and responsibility, devops.
+
+From a more practical perspective, Pypefitter represents an investment in software delivery teams who may realize that they could benefit from a software delivery pipeline but who don't have the time or interest in building and evolving a custom, hand-written pipeline, which still tends to be the normal approach these days. Similarly, there's at least some barrier to change between pipeline providers, which can make it difficult, costly, and error-prone for an organization to change from one pipeline provider to another. For example, converting a Jenkins-based pipeline to an AWS CodePipeline (and its related technologies) can be challenging and time-consuming.
+
+Even if a multi-provider model isn't desired, you might be in an organization with good governance practices where a single pipeline definition is used across many different products. In such cases it might be useful to provide a template for the pipeline that different product teams can modify for their own purposes while still satisfying all the organization's governance requirements.
+
+Pypefitter endeavors to help address this challenge and others. For example, metrics and their capture are first-class citizens within Pypefitter so that your organization can rapidly discover and act on inefficiencies within your pipeline and it's integration points.
+
+Pypefitter endeavors to be pluggable, meaning that we want to support different providers with different capabilities. Out of the box Pypefitter will support the generation of simple Jenkins and AWS pipelines via Jenkinsfiles and Terraform scripts respectively, but other options are possible such as implementing a CloudFormation version of the AWS provider.
