@@ -7,7 +7,7 @@ Each pypeline definition has the following basic structure:
 ```
 pypeline <pypeline-id> { ... }
 ```
-The `pipeline-id' is a means of uniquely identifying this pypeline and its generated files. This is especially important when it comes to gathering and publishing metrics
+The `pipeline-id` is a means of uniquely identifying this pypeline and its generated files. This is especially important when it comes to gathering and publishing metrics
 
 The simplest possible pypeline definition is shown below:
 ```
