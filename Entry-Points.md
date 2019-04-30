@@ -9,7 +9,7 @@ In addition to these global entry points, it is possible to define similar entry
 
 Entry Point | Description
 ----------- | -----------
-pypefitter.providers.<provider>.actions  | Actions specific to the <provider>.
-pypefitter.providers.<provider>.emitters | The emitters that are supported by the <provider>.
+pypefitter.providers.\<provider\>.actions  | Actions specific to the \<provider\>.
+pypefitter.providers.\<provider\>.emitters | The emitters that are supported by the \<provider\>.
 
 
